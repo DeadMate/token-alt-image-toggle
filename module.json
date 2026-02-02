@@ -3,15 +3,19 @@
   "title": "Token Alt Image Toggle",
   "description": "Allows players to set a second image for their token and toggle it for simple transformation roleplay.",
   "version": "0.1.0",
+  "url": "https://github.com/DeadMate/token-alt-image-toggle",
   "authors": [
     {
       "name": "Dead"
     }
   ],
   "compatibility": {
-    "minimum": "11",
-    "verified": "12"
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "13"
   },
+  "manifest": "https://github.com/DeadMate/token-alt-image-toggle/releases/download/v0.1.0/module.json",
+  "download": "https://github.com/DeadMate/token-alt-image-toggle/releases/download/v0.1.0/token-alt-image-toggle.zip",
   "esmodules": [
     "scripts/main.js"
   ]
